@@ -1,5 +1,11 @@
 # Gestionale Spese — Backend API
 
+## English overview
+
+The Java and Spring Boot backend for Expense Tracker stores expenses and income in PostgreSQL. It provides JWT authentication, email verification, paginated search, and financial summaries. Local Docker Compose includes PostgreSQL and Mailpit.
+
+[Try Expense Tracker](https://gestionale-spese.vercel.app/) · [Angular frontend](https://github.com/fabiozagaria/expense-tracker-angular) · [Local setup](#avvio-da-un-clone-pulito)
+
 ![Versione](https://img.shields.io/badge/versione-1.3.0-blue)
 ![Java](https://img.shields.io/badge/Java-21-blue)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1-green)
