@@ -23,7 +23,7 @@ Il perimetro funzionale è completato, salvo correzioni di bug, refactoring e fu
 - [Applicazione online](https://gestionale-spese.vercel.app/)
 - [Frontend Angular](https://github.com/fabiozagaria/expense-tracker-angular)
 - [Health backend](https://expense-tracker-api-demo-plb9.onrender.com/health)
-- [Portfolio di Fabio Zagaria](https://fabio-zagaria-portfolio.vercel.app/)
+- [Portfolio di Fabio Zagaria](https://fabiozagaria.com/)
 
 Versione 1.3.0 (contratto REST invariato): il database passa da MySQL a PostgreSQL. Migrazione Flyway unica `V1__initial_schema.sql`, username ed email unici senza distinguere maiuscole e minuscole, Testcontainers e Docker Compose su PostgreSQL, profilo `neon` per un database PostgreSQL su Neon al posto del profilo `aiven`. La demo online usa il database Neon.
 
@@ -339,4 +339,4 @@ Prima versione funzionalmente conclusa: **1.0.0**, riferimento **25 ottobre 2026
 
 **Fabio Zagaria · fabiozagariadev** — Junior Backend Developer con competenze full stack.
 
-[Portfolio](https://fabio-zagaria-portfolio.vercel.app/) · [GitHub](https://github.com/fabiozagaria)
+[Portfolio](https://fabiozagaria.com/) · [GitHub](https://github.com/fabiozagaria)
